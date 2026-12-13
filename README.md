@@ -73,42 +73,42 @@ Before running the project, make sure you have:
 - `python-dotenv`
   
 ## Installation
-1. open a terminal in the project folder.
-2. check that python is installed:
+1. Open a terminal in the project folder.
+2. Check that python is installed:
 ```bash
 python --version
 ```
-3. install the python packages:
+3. Install the Python packages:
 ```bash
 pip install -r requirements.txt
 ```  
 
 ## Envoirment Setup
-1. create a `.env` file from `.env.example`:
+1. Create a `.env` file from `.env.example`:
 ```bash
 cp .env.example .env
 ```
-2. open the new `.env` file 
+2. Open the new `.env` file 
 3. replace the example value with your own password
 ```text
 QUIZ_ADMIN_PASSWORD=your_password_here
 ```
-4. save the file.
+4. Save the file.
   
 > Do not commit your `.env` file because it may contain private information
 
 ## Usage
-1. open a terminal in the project folder
-2. run the quiz game
+1. Open a terminal in the project folder
+2. Run the quiz game
 ```bash
 python main.py
 ```
-3. choose `yes` or `no` for admin mode
-4. if you choose `yes`, enter the password from your `.env` file
-5. enter your name 
-6. answer the questions
-7. see your final score and message
-8. your result is saved in `results.txt`
+3. choose `yes` or `no` for admin access 
+4. If you choose `yes`, enter the password from your `.env` file
+5. Enter your name 
+6. Answer the questions
+7. See your final score and message
+8. Your result is saved in `results.txt`
 
 ## Example Output
 ```text
